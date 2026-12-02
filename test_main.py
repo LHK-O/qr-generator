@@ -7,6 +7,16 @@ def test_generate_qr_code_with_text():
     assert path == "qr_code.png"
 
 def test_generate_qr_code_with_url():
-    url = "https://docs.python.org/3/tutorial/venv.html"
-    path = generate_qr_code(url)
+    text = "https://docs.python.org/3/tutorial/venv.html"
+    path = generate_qr_code(text)
+    assert path == "qr_code.png"
+
+def test_generate_qr_code_empty():
+    text = ""
+    path = generate_qr_code(text)
+    assert path == "qr_code.png"
+
+def test_generate_qr_code_characters():
+    text = "!@#$$%^&^&*()"
+    path = generate_qr_code(text)
     assert path == "qr_code.png"
