@@ -1,5 +1,6 @@
-import streamlit as st
 import segno
+import streamlit as st
+
 
 def main():
     '''
