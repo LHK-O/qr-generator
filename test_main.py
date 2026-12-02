@@ -1,6 +1,9 @@
-import pytest
 import os
+
+import pytest
+
 from main import generate_qr_code
+
 
 @pytest.fixture(autouse=True)
 def cleanup():
